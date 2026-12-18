@@ -291,7 +291,7 @@
       'exp1.b4': 'Creating and documenting network topologies using Microsoft Visio.',
       'exp1.b5': 'Performing basic Linux administration, including users, services, and networking.',
       'exp1.b6': 'Managing basic virtualization using Virtual Machines.',
-      'exp2.date': 'February 2026 – Present',
+      'exp2.date': 'February 2026 – December 2026',
       'exp2.b1': 'Managing a YouTube channel, including editing, uploading, and content optimization.',
       'exp2.b2': 'Using CapCut or other editing software.',
       'exp2.b3': 'Creating short-form video content to increase engagement.',
